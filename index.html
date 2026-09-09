@@ -34,6 +34,7 @@
   <link rel="stylesheet" href="css/sections.css" />
   <link rel="stylesheet" href="css/pin.css?v=3" />
   <link rel="stylesheet" href="css/smooth.css?v=1" />
+  <link rel="stylesheet" href="css/practice.css?v=4" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
 </head>
 
@@ -428,6 +429,75 @@
     <!-- ===============================================================
          08 · EXPERIENCE — a product roadmap, not a resume
          =============================================================== -->
+    <section id="practice" class="section practice" aria-labelledby="practice-title" data-stage="0">
+      <p class="section__label">From discussion to detail</p>
+      <h2 id="practice-title">Watch the work take shape.</h2>
+      <p class="practice__intro">One screen. Six stages. Select a stage to see the work behind it.</p>
+      <div class="practice__controls" aria-label="Explore the design stages">
+        <button type="button" data-practice-stage="0" aria-pressed="true">01 · Discover</button>
+        <button type="button" data-practice-stage="1" aria-pressed="false">02 · Design</button>
+        <button type="button" data-practice-stage="2" aria-pressed="false">03 · Validate</button>
+        <button type="button" data-practice-stage="3" aria-pressed="false">04 · Deliver</button>
+        <button type="button" data-practice-stage="4" aria-pressed="false">05 · Lead</button>
+        <button type="button" data-practice-stage="5" aria-pressed="false">06 · Improve</button>
+      </div>
+      <div class="practice__desk">
+        <div class="practice__note">
+          <span class="practice__eyebrow" id="practice-source">User context</span>
+          <h3 id="practice-question">What needs attention first?</h3>
+          <p id="practice-detail">An observation becomes a question for the screen.</p>
+          <span class="practice__method" id="practice-method">Research → insight</span>
+          <ul class="practice__methods" id="practice-methods" aria-label="Methods in this stage">
+            <li>User research</li><li>Field observation</li><li>Journey mapping</li><li>Competitive analysis</li>
+          </ul>
+        </div>
+        <div class="practice__screen" aria-label="Visual examples of the work within each design stage">
+          <div class="practice__screen-bar"><span id="practice-board-title">Research board</span><span class="practice__screen-status" id="practice-board-status">4 signals</span></div>
+
+          <div class="practice__visual practice__visual--discover" data-practice-visual="0">
+            <div class="practice__evidence"><span>Field observation</span><strong>People leave the flow to find context</strong><small>Observed behaviour</small></div>
+            <div class="practice__journey" aria-label="Journey map with one point of friction"><span>Arrive</span><i></i><span>Explore</span><i class="is-friction"></i><span>Decide</span><i></i><span>Act</span></div>
+            <div class="practice__compare"><span>Market pattern</span><strong>3 of 4 comparable products surface context earlier</strong></div>
+          </div>
+
+          <div class="practice__visual practice__visual--design" data-practice-visual="1" hidden>
+            <div class="practice__flow" aria-label="User flow from entry to confirmation"><span>Entry</span><i>→</i><span>Choose</span><i>→</i><span>Review</span><i>→</i><span>Done</span></div>
+            <div class="practice__frames"><div><small>Mobile</small><b></b><b></b><em>Continue</em></div><div><small>Desktop</small><b></b><b></b><em>Continue</em></div></div>
+            <div class="practice__stepper"><span class="is-complete">1</span><i></i><span class="is-active">2</span><i></i><span>3</span><small>Onboarding progress</small></div>
+          </div>
+
+          <div class="practice__visual practice__visual--validate" data-practice-visual="2" hidden>
+            <div class="practice__ab"><div><small>Variant A</small><strong>View details</strong><span>Action competes with content</span></div><div class="is-selected"><small>Variant B</small><strong>Review proposal →</strong><span>Clear action and expectation</span></div></div>
+            <div class="practice__checks"><span><i>✓</i> Keyboard order</span><span><i>✓</i> Contrast</span><span><i>!</i> Error recovery</span></div>
+            <div class="practice__finding"><span>Usability finding</span><strong>Make the next action explicit before refining the interface.</strong></div>
+          </div>
+
+          <div class="practice__visual practice__visual--deliver" data-practice-visual="3" hidden>
+            <div class="practice__component"><small>Component · Action card</small><div><span>Default</span><span>Hover</span><span>Loading</span><span>Success</span><span>Error</span></div></div>
+            <div class="practice__spec"><span>Spacing</span><strong>16</strong><span>Radius</span><strong>8</strong><span>Focus</span><strong>2px</strong></div>
+            <div class="practice__handoff"><span><i class="is-done"></i>Design ready</span><span><i class="is-done"></i>Engineering reviewed</span><span><i></i>Implementation check</span></div>
+          </div>
+
+          <div class="practice__visual practice__visual--lead" data-practice-visual="4" hidden>
+            <div class="practice__alignment"><span>USER</span><span>BUSINESS</span><span>ENGINEERING</span><strong>SHARED<br>DIRECTION</strong></div>
+            <div class="practice__tradeoff"><small>Decision</small><strong>Release the clearer core flow first</strong><span>Value ↑ &nbsp; Effort ↓ &nbsp; Risk understood</span></div>
+            <div class="practice__critique"><span>Design critique</span><strong>Explain the decision, not personal preference.</strong></div>
+          </div>
+
+          <div class="practice__visual practice__visual--improve" data-practice-visual="5" hidden>
+            <div class="practice__chart" aria-label="Product signal improving over four reviews"><span style="--h:34%"></span><span style="--h:48%"></span><span style="--h:62%"></span><span style="--h:76%"></span><i>Product signal</i></div>
+            <div class="practice__feedback-list"><span>Analytics <b>Where does progress stop?</b></span><span>User feedback <b>What remains unclear?</b></span><span>Design QA <b>Did the intended experience ship?</b></span></div>
+            <div class="practice__loop"><span>Measure</span><i>→</i><span>Learn</span><i>→</i><span>Improve</span><i>↺</i></div>
+          </div>
+
+          <span class="practice__annotation" id="practice-annotation">Evidence before assumptions</span>
+        </div>
+        <div class="practice__pieces" aria-hidden="true"><span id="practice-artifact-one">Observation</span><span id="practice-artifact-two">Journey map</span><span id="practice-artifact-three">Competitive review</span></div>
+      </div>
+      <div class="practice__footer"><p id="practice-outcome" role="status">What we learned: the next action needs a clear place.</p><button type="button" id="practice-next">Design the journey →</button></div>
+      <p class="practice__disclosure">Illustration of a design workflow, not a project result. Select a stage to explore it.</p>
+    </section>
+
     <section id="experience" class="section experience" data-lx="50%" data-lsize="64vmax" aria-labelledby="experience-title">
       <div class="section__head section__head--stacked">
         <p class="section__label" id="experience-title">Experience</p>
@@ -505,5 +575,6 @@
   <script defer src="js/vendor/lenis.min.js"></script>
   <script defer src="js/vendor/SplitText.min.js"></script>
   <script type="module" src="js/main.js?v=2"></script>
+  <script defer src="js/practice.js?v=5"></script>
 </body>
 </html>
