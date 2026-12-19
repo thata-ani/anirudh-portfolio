@@ -23,7 +23,7 @@ import { initHorizontalRoadmap } from "./modules/horizontal-roadmap.js";
 import { initLightField } from "./modules/lightfield.js";
 import { initCompanies } from "./modules/companies.js";
 import { initTeam } from "./modules/team.js";
-import { initContact } from "./modules/contact.js";
+import { initContact } from "./modules/contact.js?v=3";
 import { initExplore } from "./modules/explore.js";
 import { initHeroGraphic } from "./modules/herographic.js";
 import { initMusic } from "./modules/music.js";
